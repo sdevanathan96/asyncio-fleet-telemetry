@@ -1,0 +1,22 @@
+[project]
+name = "fleet-telemetry"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "structlog>=24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "mypy>=1.10",
+]
+grpc = [
+    "grpcio>=1.75.1",
+    "grpcio-tools>=1.75.1",
+    "protobuf>=4.25",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
